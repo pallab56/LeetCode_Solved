@@ -53,28 +53,28 @@ int main(){
 }
 
 
-// bool isPalindrome(string s) {
-//         //cout<<s<<endl;
-//         // cout<<s.size()<<endl;
-//          for (int i = 0; i < s.size(); i++) {
-//             s[i] = tolower(s[i]);
+//  bool isPalindrome(string s) {
+//         int left = 0;
+//         int right = s.length() - 1;
+
+//         while (left < right) {
+//             // 1. Skip non-alphanumeric characters from the left
+//             if (!isalnum(s[left])) {
+//                 left++;
+//             }
+//             // 2. Skip non-alphanumeric characters from the right
+//             else if (!isalnum(s[right])) {
+//                 right--;
+//             }
+//             // 3. Compare both valid characters in lowercase
+//             else {
+//                 if (tolower(s[left]) != tolower(s[right])) {
+//                     return false; // Mismatch found
+//                 }
+//                 left++;
+//                 right--;
+//             }
 //         }
-//         // s.erase(remove(s.begin(),s.end()," "),s.end());
-//         s.erase(remove_if(s.begin(), s.end(), [](char c) {
-//             return !isalnum(c);
-//         }), s.end());
-        
-//         //cout<<s<<endl;
-//         //cout<<s.size()<<endl;
-//         //string temp = s;
-//         int start = 0  , end = s.size() - 1;
-//         while(start < end)
-//         {
-//             //swap(temp[start++] , temp[end--]);
-//             if(s[start++] != s[end--])
-//                 return false;
-//         }
-//         // cout<<temp;
-//         // return s == temp;
-//         return true;
+
+//         return true; // All characters matched
 //     }
